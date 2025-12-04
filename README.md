@@ -6,3 +6,10 @@ A clean, responsive To-Do List application built exclusively with HTML, CSS, and
 - CSS
 - JS
 - Figma
+
+## Images
+### Paper Wireframe Image :-
+![Image](assets/images/wireFrame.jpg)
+
+### Digital Wireframe Image (Figma) :-
+![Image](assets/images/FigmaWireframe.png)
