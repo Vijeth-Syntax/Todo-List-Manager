@@ -1,7 +1,49 @@
 :root {
     --primary-color: #DC143C;
-    --secondary-color: #DC143C; opacity: 25%;
+    --secondary-color: #f7a5b6;
     --border-color: #321313;
     --text-color: #000000;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: var(--secondary-color); */
+    background-image: url(../assets/images/todoBG.jpg);
+    background-size: cover;
+    background-repeat: repeat;
+}
+
+.main-container {
+    /* background-image: url(/assets/images/todoBGog.png); */
+    background-color: transparent;
+    height: 80vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+#todo-head {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 40%;
+    width: 40%;
+    background-color: whitesmoke;
+    justify-content: center;
+    align-items: center;
+    border: 0.5rem solid var(--border-color);
+    border-radius: 20%;
+
+    img {
+        width: 50px;
+    }
+}
